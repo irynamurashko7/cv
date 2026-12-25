@@ -15,9 +15,25 @@ experiences:
     location: Kyiv
   positions:
   - designation: Freelance
-    start: 2025
+    start: 2026
     responsibilities:
     - Helped software teams turn complex technical information into clear, structured documentation that developers and users can actually work with.
+
+- company:
+    name: Under NDA
+    location: Remote
+  positions:
+  - designation: Localization Specialist / OEM Engineer
+    start: 2025
+    end: 2026
+    responsibilities:
+    - Created and edited in-game texts, coordinating localization into 20 languages using a Claude-based workflow.
+    - Adapted localized content to market-specific regulatory requirements while maintaining linguistic quality and consistency.
+    - Developed a Go-based tool with AI coding assistants to replace the client's exact-match translation memory lookup.
+    - Implemented approved terminology enforcement and number preservation across all target languages.
+    - Integrated experimental Claude and OpenAI API checks to compare translated segments against source texts and identify potential discrepancies.
+    - Supported the release of 20+ games through the improved localization workflow.
+    - Reduced localization turnaround time by nearly 50%.
 
 - company:
     name: Zone 3000 Ltd.

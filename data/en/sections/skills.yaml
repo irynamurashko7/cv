@@ -280,6 +280,12 @@ skills:
     summary: "Writing and maintaining Swagger/OpenAPI specifications in YAML for API documentation."
     categories: ["dev"]
     column: 2
+
+  - name: XML
+    summary: "Authoring and structuring XML content, applied hands-on in a DITA documentation sample; earlier basic exposure to XML in other contexts."
+    logo: /images/sections/skills/xml.svg
+    categories: ["dev"]
+    column: 2
   
   - name: Postman
     logo: /images/sections/skills/postman.svg

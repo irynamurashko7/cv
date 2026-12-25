@@ -7,7 +7,7 @@ section:
   showOnNavbar: true
 
 # your designation
-designation: Senior Technical Writer | Documentation Engineer
+designation: Senior Technical Writer | Documentation Engineer | OEM Engineer
 
 # a summary of what you do
 summary: |
@@ -21,6 +21,12 @@ summary: |
   My background in customer support and project management also gives me a strong user-oriented perspective and experience translating technical information into clear, practical instructions.
   
   I also have a background in translation and philology, with professional experience working across English, German, Ukrainian, and Russian. This has strengthened my attention to terminology, consistency, and clear communication.
+  
+  My recent job has also involved AI-assisted content production and workflow automation.
+  I created in-game content and coordinated localization into 20 languages, accounting for market-specific regulatory requirements.
+  To improve the process, I developed a Go-based tool with AI coding assistants to enforce terminology consistency and preserve numerical values across translations.
+  I also experimented with Claude and OpenAI API integrations for translation quality checks.
+  This workflow supported the release of 20+ games and reduced turnaround time by nearly 50%.
   
   After a period of freelance work, I'm returning to full-time technical writing and looking for a role where I can contribute to developer-facing and product documentation.
 
